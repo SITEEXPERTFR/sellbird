@@ -1,0 +1,20 @@
+[
+  {
+    "priorite": 1,
+    "marque": "Atelier Exemple",
+    "secteur": "Accessoires",
+    "site": "https://atelier.example",
+    "indice_shopify": "Mention dans le pied de page, à confirmer",
+    "preuve_shopify": "https://atelier.example/mentions",
+    "fait": "Votre FAQ propose le dépôt des retours en boutique.",
+    "preuve_sav": "https://atelier.example/retours",
+    "email": "contact@atelier.example",
+    "canal": "Accueil",
+    "preuve_contact": "https://atelier.example/contact",
+    "cible": "Camille · responsable e-commerce",
+    "preuve_cible": "https://atelier.example/equipe",
+    "vigilance": "Confirmer le rôle et la remontée des dépôts magasin.",
+    "objet": "Du dépôt en boutique à la réception du retour",
+    "question": "Quand une cliente vous relance, combien de temps faut-il pour retrouver son retour ?"
+  }
+]
