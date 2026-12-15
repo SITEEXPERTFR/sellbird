@@ -5,6 +5,11 @@
 # Data
 data/
 *.db
+# Private Après files, even if placed next to the scripts on Windows
+Apres-Prospection*.xlsx
+releve_sav_*.csv
+releve_sav_*.xlsx
+tickets_sav.csv
 
 # Python
 __pycache__/

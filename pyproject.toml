@@ -43,6 +43,7 @@ dependencies = [
 dev = [
     "pytest>=8.0,<9",
     "pytest-asyncio>=0.23,<1",
+    "openpyxl>=3.1,<4",  # Offline workbook preparation tests; not part of the app.
 ]
 
 [project.urls]

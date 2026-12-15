@@ -9,6 +9,10 @@ minor versions can still change behaviour.
 
 ### Added
 
+- **Après, a French after-sales pilot for Shopify, runs from the checkout.**
+  The [reporting tools](docs/apres-sav.md) flag shipping, tracking and return
+  exceptions for human review in CSV or Excel. The [interactive demo](pilote_sav/README.md)
+  uses fictional orders and needs no store credentials. Neither tool sends customer replies.
 - **`writer.require_tip: true` skips prospects with nothing to build a tip
   on.** A first email is meant to name one concrete thing the sender would
   change; with no finding about the company, the draft could only say it had no

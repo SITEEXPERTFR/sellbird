@@ -1,0 +1,56 @@
+# Modèle pour un espace Sellbird dédié. Ne pas inventer l’identité de l’expéditeur.
+persona:
+  name: ""
+  company: ""
+  role: "Pilote SAV Shopify"
+  email: ""
+  linkedin: ""
+  tone: "Français, vouvoiement, concret, direct, une question métier."
+product:
+  name: "Après — SAV sans dossiers perdus"
+  description: >-
+    Rapprocher Shopify en lecture seule et un outil SAV existant. Détecter les exceptions
+    après Noël et regrouper les relances sans remplacer le logiciel de support.
+  pricing: "Pilote à 1 500 €, 750 € à la commande et 750 € à la livraison, sur devis."
+  key_benefits:
+    - "Alerter sur les retards d’expédition, le suivi absent ou bloqué et les retours en attente."
+    - "Montrer à l’équipe quoi vérifier, avec un brouillon modifiable et des seuils réglables."
+    - "Ni envoi au client, ni annulation, ni remboursement automatiques. Aucun transfert à un LLM."
+  objection_responses:
+    Déjà équipé: "Quelles exceptions devez-vous encore rapprocher à la main ? Si tout est couvert, ne pas insister."
+    Peu de demandes: "Quelques tickets par semaine ne justifient pas ce pilote."
+    Prix: "Comparer le temps réellement passé au coût. Ne pas promettre de gain."
+  offer:
+    primary: "Installation, tests et prise en main en 3 à 5 jours après cadrage et accès."
+    entry: "Démo en 10 minutes sur commandes fictives, sans accès à la boutique."
+    goal: book_call
+    booking_method: ask_preference
+    meeting_duration: 10 minutes
+icp:
+  industries: [Prêt-à-porter, Accessoires, Maroquinerie, Bijoux et montres, Lingerie]
+  company_size: "SAV dédié ; volume quotidien et temps manuel à qualifier"
+  titles: [Fondateur, Fondatrice, Cofondateur, Cofondatrice, Responsable e-commerce, Responsable SAV, Head of e-commerce]
+  geography: [France]
+  hiring_signals: [SAV, service client, logistique e-commerce]
+  keyword_variants:
+    Prêt-à-porter: ['"propulsé par Shopify" "retours" "service client" vêtements']
+    Accessoires: ['"Shopify" "retours" "numéro de commande" accessoires de mode']
+channels:
+  email:
+    enabled: false
+    provider: gmail
+    require_approval: true
+    send_to_risky: false
+    follow_ups: false
+    max_daily_sends: 15
+    send_window: {start: '09:00', end: '17:00', weekdays_only: true, recipient_timezone: false}
+  linkedin: {enabled: false}
+usage:
+  quiet_hours: {start: '19:00', end: '08:00', timezone: Europe/Paris}
+compliance:
+  postal_address: ""
+  opt_out_line: "Si vous préférez ne plus être contacté, dites-le-moi en réponse."
+  do_not_contact: []
+writer:
+  require_tip: true
+  email_rules: pilote_sav/regles.md
